@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Editors
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# Real data must never be committed: only data/sample/ (synthetic) is tracked
+data/input/
+data/db/
+data/exports/
+assets/templates/
+*.db

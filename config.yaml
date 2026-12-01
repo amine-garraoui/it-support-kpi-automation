@@ -1,0 +1,13 @@
+company_name: "IT Support"
+api_title: "IT Support KPI API"
+
+data:
+  tickets_path: "data/sample/tickets.csv"
+  satisfaction_path: "data/sample/survey.csv.gz"
+  employees_path: "data/sample/employees.csv.gz"
+  exports_dir: "data/exports"
+
+thresholds:
+  anomaly_std_multiplier: 1.5
+  anomaly_window_months: 6
+  recurrent_requester_min: 5
